@@ -13,11 +13,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_u8y72")
 grid_classic = NodePath("MainMargin/MainLayout/ContentArea/ClassicView")
-list_modern = NodePath("MainMargin/MainLayout/ContentArea/ModernView/MarginContainer/VBoxSlots")
+list_modern = NodePath("MainMargin/MainLayout/ContentArea/ModernContainer/ModernView/MarginContainer/VBoxSlots")
 lbl_title = NodePath("MainMargin/MainLayout/Header/lblTitle")
 mode_toggle_container = NodePath("MainMargin/MainLayout/Header/HBoxContainer")
 pagination_container = NodePath("MainMargin/MainLayout/Pagination")
-btn_add_new_slot = NodePath("MainMargin/MainLayout/ContentArea/btnAddNewSlot")
+btn_add_new_slot = NodePath("MainMargin/MainLayout/ContentArea/ModernContainer/btnAddNewSlot")
 box_pagination = NodePath("MainMargin/MainLayout/Pagination/PageNumbers")
 btn_mode_save = NodePath("MainMargin/MainLayout/Header/HBoxContainer/btnModeSave")
 btn_mode_load = NodePath("MainMargin/MainLayout/Header/HBoxContainer/btnModeLoad")
@@ -92,25 +92,30 @@ theme_override_constants/h_separation = 30
 theme_override_constants/v_separation = 30
 columns = 3
 
-[node name="ModernView" type="ScrollContainer" parent="MainMargin/MainLayout/ContentArea" unique_id=1832526522]
+[node name="ModernContainer" type="VBoxContainer" parent="MainMargin/MainLayout/ContentArea" unique_id=1904827163]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="ModernView" type="ScrollContainer" parent="MainMargin/MainLayout/ContentArea/ModernContainer" unique_id=1832526522]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="MarginContainer" type="MarginContainer" parent="MainMargin/MainLayout/ContentArea/ModernView" unique_id=1438206653]
+[node name="MarginContainer" type="MarginContainer" parent="MainMargin/MainLayout/ContentArea/ModernContainer/ModernView" unique_id=1438206653]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="VBoxSlots" type="VBoxContainer" parent="MainMargin/MainLayout/ContentArea/ModernView/MarginContainer" unique_id=2035925162]
+[node name="VBoxSlots" type="VBoxContainer" parent="MainMargin/MainLayout/ContentArea/ModernContainer/ModernView/MarginContainer" unique_id=2035925162]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 15
 
-[node name="btnAddNewSlot" type="Button" parent="MainMargin/MainLayout/ContentArea" unique_id=797496496]
+[node name="btnAddNewSlot" type="Button" parent="MainMargin/MainLayout/ContentArea/ModernContainer" unique_id=797496496]
 layout_mode = 2
 size_flags_horizontal = 8
-size_flags_vertical = 8
 text = "PAGE_SAVELOAD_BTN_ADDNEWSLOT"
 metadata/_edit_use_anchors_ = true
 
