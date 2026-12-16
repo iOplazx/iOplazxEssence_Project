@@ -6,7 +6,7 @@ extends Control
 # ==
 # TestMainGame (TestMainGame) [Script: TestMainGame]
 # ├── ColorRect (ColorRect)      
-# ├── BackgroundLayer (TextureRect)                     
+# ├── BackgroundLayer (TextureRect)  (hide)                   
 # ├── GameplayDirector (EssenceGameplayDirector)   
 # │   ├── EnviromentFilter (CanvasModulate)           
 # │   ├── ActiveLocation (Node2D)    
@@ -15,7 +15,7 @@ extends Control
 # │   └── HUD_Layer (CanvasLayer) 
 # │       ├── TranslationManager (Node)   
 # │       ├── EssenceDialogBox (EssenceDialogBox)              
-# │       └── FadeOverlay (ColorRect)                           
+# │       └── FadeOverlay (ColorRect)  (hide)                       
 # ├── TutorialPanelUI (EssenceTutorialPanel)    
 # └── PanelControles (Panel)   
 #     └── ...   

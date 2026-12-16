@@ -8,11 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://fwqudcao7suo" path="res://addons/iOplazxEssence/resources/images/icon/icon_load.png" id="3_xfdxw"]
 [ext_resource type="Texture2D" uid="uid://cxyunorkubncg" path="res://addons/iOplazxEssence/resources/images/icon/icon_trash.png" id="4_6uswm"]
 
-[node name="SlotModern" type="PanelContainer" unique_id=713909698 node_paths=PackedStringArray("img_screenshot", "lbl_title", "lbl_date", "lbl_play_time", "lbl_game_version", "lbl_save_version", "btn_edit", "btn_save", "btn_load", "btn_delete")]
+[node name="SlotModern" type="PanelContainer" unique_id=713909698 node_paths=PackedStringArray("img_screenshot", "lbl_title", "lbl_location", "lbl_date", "lbl_play_time", "lbl_game_version", "lbl_save_version", "btn_edit", "btn_save", "btn_load", "btn_delete")]
 custom_minimum_size = Vector2(400, 50)
 script = ExtResource("1_54c42")
 img_screenshot = NodePath("HBox/ScreenshotRect")
 lbl_title = NodePath("HBox/TextDetails/TopRow/lblSaveTitle")
+lbl_location = NodePath("HBox/TextDetails/BottomRow/lblLocation")
 lbl_date = NodePath("HBox/TextDetails/BottomRow/lblDate")
 lbl_play_time = NodePath("HBox/TextDetails/TopRow/lblPlayTime")
 lbl_game_version = NodePath("HBox/VersionBadges/BoxGameVersion/lblGameVersion")
@@ -58,7 +59,7 @@ layout_mode = 2
 
 [node name="lblLocation" type="Label" parent="HBox/TextDetails/BottomRow" unique_id=1559960047]
 layout_mode = 2
-text = "Castillo de Kumi"
+text = "(Problem get name of location)"
 
 [node name="Spacer" type="Control" parent="HBox/TextDetails/BottomRow" unique_id=1166029090]
 layout_mode = 2

@@ -7,6 +7,7 @@ signal on_action_requested(action: String, slot_id: String)
 @export_group("UI References")
 @export var img_screenshot: TextureRect
 @export var lbl_title: Label
+@export var lbl_location: Label
 @export var lbl_date: Label
 @export var lbl_play_time: Label 
 @export var lbl_game_version: Label  # Optional in the inspector
@@ -86,6 +87,9 @@ func _setup_populated_slot(save_data: Dictionary) -> void:
 	if lbl_title: lbl_title.text = save_data.get("title", "No Title")
 	if lbl_date: lbl_date.text = save_data.get("date_string", "00/00/00 00:00:00")
 	if lbl_play_time: lbl_play_time.text = save_data.get("play_time", "00:00:00")
+
+	if lbl_location: 
+		lbl_location.text = save_data.get("description", save_data.get("location", "Unknown Area"))
 
 	# 1. Saved schema version (Pure read of the base key)
 	if lbl_save_version:
